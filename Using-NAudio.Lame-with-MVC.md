@@ -21,6 +21,6 @@ In order for the native DLLs to be located the `bin` folder must be added to the
 			}
 		}
 
-This will update the `PATH` environment variable to include the `bin` folder, but only if it does not already contain that folder.
+This will update the `PATH` environment variable to include the `bin` folder, but only if it does not already contain that folder.  After this the system will be able to locate the native DLLs in that folder.
 
 [1]: http://stackoverflow.com/questions/20063768/system-io-filenotfoundexception-could-not-load-file-or-assembly-lamedllwrap-v#comment29891794_20065606
